@@ -119,6 +119,30 @@
       },
       "symbol": { "kuerzel": "CAD", "farbe": "#7A4FD6", "datei": "cad" },
       "selbstUpdate": { "aktiv": false }
+    },
+    {
+      "id": "gutachten",
+      "name": "BIB Gutachten",
+      "alteNamen": [],
+      "beschreibung": "Gutachten, Ortstermine und Messwerte für Sachverständige",
+      "repo": "bib-ingenieurbuero/BIB-Gutachten-releases",
+      "installerArt": "inno",
+      "setupAsset": "BIB-Gutachten-Setup-{v}.exe",
+      "stilleArgumente": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP- /MERGETASKS=\"!desktopicon\"",
+      "erstinstallationsArgumente": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP- /CURRENTUSER /MERGETASKS=\"!desktopicon\"",
+      "kanaele": { "stabil": { "vorabversionen": false }, "test": { "vorabversionen": true } },
+      "gesperrteVersionen": [],
+      "updateInfoDatei": "SHA256SUMS.txt",
+      "erkennung": {
+        "exe": "bib-gutachten.exe",
+        "anzeigeName": "BIB Gutachten",
+        "bekanntePfade": [
+          "%LOCALAPPDATA%\\Programs\\BIB Gutachten\\bib-gutachten.exe",
+          "%ProgramFiles%\\BIB Gutachten\\bib-gutachten.exe"
+        ]
+      },
+      "symbol": { "kuerzel": "GA", "farbe": "#BFE03A", "datei": "gutachten" },
+      "selbstUpdate": { "aktiv": false }
     }
   ]
 }
